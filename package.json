@@ -1,0 +1,39 @@
+{
+  "name": "fifa-wc2026-stadium-assistant",
+  "version": "1.0.0",
+  "description": "GenAI-powered Smart Stadium Operations Assistant for FIFA World Cup 2026",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "test": "jest --runInBand --forceExit",
+    "test:coverage": "jest --coverage --runInBand --forceExit",
+    "lint": "eslint .",
+    "build:frontend": "cd client && npm install && npm run build"
+  },
+  "keywords": ["fifa", "world-cup", "stadium", "genai", "assistant"],
+  "author": "FIFA WC2026 Hackathon",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "openai": "^4.28.0",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "winston": "^3.11.0",
+    "uuid": "^9.0.0",
+    "joi": "^17.12.0",
+    "node-cache": "^5.1.2",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "nodemon": "^3.0.2",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
